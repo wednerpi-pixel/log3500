@@ -1,0 +1,51 @@
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.heading-font {
+  font-family: 'Fraunces', serif;
+  color: rgb(31, 41, 55);
+  font-weight: 800;
+  font-size: 32px;
+}
+
+p {
+  color: rgb(107, 114, 128);
+  font-size: 17px;
+}
+
+/* Bottom-border only input fields */
+.custom-input {
+  border: none !important;
+  border-bottom: 2px solid #d1d5db !important;
+  border-radius: 0 !important;
+  padding: 0.75rem 0 !important;
+  background: transparent !important;
+  transition: all 0.2s ease !important;
+}
+
+.custom-input:focus {
+  border-bottom-color: #3b82f6 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.custom-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Pill-shaped button */
+.custom-button {
+  border-radius: 50px !important;
+  background: rgb(59, 130, 246);
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
+
+.custom-button:hover {
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3) !important;
+  opacity: 1 !important;
+}
